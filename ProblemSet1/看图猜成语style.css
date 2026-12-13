@@ -1,0 +1,23 @@
+body{
+      background-color: #c5c5ea;
+    }
+
+#answer{
+        width:300px;
+        font-size:18px;
+        padding:6px;
+    }
+
+button{
+        font-size:28px;
+        padding:8px 18px;
+    }
+
+#result{
+        padding:10px;
+        font-size:20px;
+    }
+
+#pic{
+        font-size:68px;
+}
